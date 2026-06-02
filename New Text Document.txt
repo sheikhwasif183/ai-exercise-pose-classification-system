@@ -1,0 +1,23 @@
+py -0
+
+winget install Python.Python.3.11
+
+-3.13
+-3.11
+
+cd "D:\UTS\Semester 04\Research Project\test"
+
+py -3.11 -m venv venv
+
+.\venv\Scripts\activate
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+.\venv\Scripts\Activate.ps1
+
+(venv) PS D:\UTS\Semester 04\Research Project\test>
+
+python -m pip install --upgrade pip
+python -m pip install streamlit streamlit-webrtc tornado av mediapipe==0.10.14 opencv-python torch joblib numpy
+
+python -m streamlit run app.py
